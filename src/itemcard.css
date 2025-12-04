@@ -1,0 +1,11 @@
+.card{background:var(--card);border-radius:var(--radius);padding:12px;display:flex;gap:12px;align-items:center;box-shadow:var(--shadow)}
+.thumb img{width:120px;height:80px;object-fit:cover;border-radius:8px}
+.thumb .placeholder{width:120px;height:80px;display:flex;align-items:center;justify-content:center;background:#fff3e6;color:#ff9a66;border-radius:8px;font-weight:600}
+.info{flex:1}
+.title{font-weight:700}
+.meta{font-size:13px;color:var(--muted);margin-top:4px}
+.price{margin-top:8px;font-weight:800;color:var(--orange-dark)}
+.controls{margin-top:10px;display:flex;align-items:center;gap:10px}
+.qty-btn{padding:6px 10px;border-radius:8px;border:1px solid #f3f4f6;background:white;cursor:pointer}
+.qty-btn.orange{background:var(--orange);color:white;border:0}
+.qty-num{min-width:28px;text-align:center;font-weight:700}

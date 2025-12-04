@@ -1,0 +1,22 @@
+:root{
+  --orange:#ff6a00;
+  --orange-dark:#e05500;
+  --bg:#fff6f2;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --shadow: 0 8px 24px rgba(15,23,42,0.06);
+  --radius:12px;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+body{background:linear-gradient(180deg,#fff8f2 0%, #fff 100%);color:#111827}
+.app-root{min-height:100vh}
+.app-main{padding:20px 18px;max-width:1200px;margin:0 auto}
+.section{max-width:1100px;margin:18px auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.btn{padding:8px 12px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+.btn.ghost{background:transparent;border:1px solid rgba(0,0,0,0.06)}
+.btn.orange{background:var(--orange);color:white}
+.btn.orange.big{padding:12px 18px;font-size:16px}
+.muted{color:var(--muted);font-size:14px}

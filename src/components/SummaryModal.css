@@ -1,0 +1,173 @@
+/* ----------------------------- */
+/* Modal Overlay */
+.summary-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Modal Card */
+.summary-modal {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 380px; /* slightly smaller card */
+  max-height: 85%;
+  overflow-y: auto;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  font-family: sans-serif;
+}
+
+/* Compact Table */
+.summary-table.compact {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  margin-top: 10px;
+}
+
+.summary-table.compact th,
+.summary-table.compact td {
+  border: 1px solid #ddd;
+  padding: 4px;
+  text-align: center;
+}
+
+/* Quantity Buttons */
+.qty-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.qty-buttons button {
+  padding: 2px 6px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  background-color: #f0f0f0;
+}
+
+/* Remove Button */
+.remove-btn {
+  background: #ff4d4f;
+  color: #fff;
+  border: none;
+  padding: 3px 6px;
+  font-size: 0.75rem;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+/* Place Order Button */
+.place-order-btn {
+  background: #4caf50;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  margin-top: 10px;
+  margin-right: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+/* Close Button */
+.close-btn {
+  background: #999;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  margin-top: 10px;
+  margin-right: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+/* ----------------------------- */
+/* Floating Basket */
+.floating-basket {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #4caf50;
+  color: #fff;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 100;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+}
+
+.floating-basket:hover {
+  transform: scale(1.1);
+}
+
+/* Basket Item Count */
+.basket-count {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #ff4d4f;
+  color: #fff;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+/* ----------------------------- */
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .summary-modal {
+    width: 95%;
+    max-width: 320px;
+    padding: 10px;
+    font-size: 0.8rem;
+  }
+
+  .qty-buttons button {
+    padding: 2px 4px;
+    font-size: 0.7rem;
+  }
+
+  .remove-btn,
+  .place-order-btn,
+  .close-btn {
+    padding: 5px 10px;
+    font-size: 0.75rem;
+  }
+
+  .floating-basket {
+    width: 45px;
+    height: 45px;
+    font-size: 1.2rem;
+  }
+
+  .basket-count {
+    width: 16px;
+    height: 16px;
+    font-size: 0.7rem;
+  }
+}
